@@ -2,7 +2,7 @@
 
 | Version | Date |
 |---|---|
-| [v2.8.0](Data_Portal_Release_Notes.md#release-290) | Oct 29, 2026 |
+| [v2.8.0](Data_Portal_Release_Notes.md#release-290) | Jan 5, 2027 |
 | [v2.8.0](Data_Portal_Release_Notes.md#release-280) | June 29, 2026 |
 | [v2.7.0](Data_Portal_Release_Notes.md#release-270) | April 27, 2026 |
 | [v2.6.0](Data_Portal_Release_Notes.md#release-260) | March 16, 2026 |
@@ -49,7 +49,7 @@
 ## Release 2.9.0
 
 * __GDC Product__: GDC Data Portal
-* __Release Date__: Oct 29, 2026
+* __Release Date__: Jan 5, 2027
 
 ### New Features and Changes
 
