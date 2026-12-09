@@ -54,7 +54,7 @@ fi
 
 # Building virtualenv and installing dependencies
 echo "$(date +'%d %B %Y - %k:%M'): ${ENVIRONMENT}: Building virtualenv for ${ENVIRONMENT}"
-python3 -m virtualenv -p python3.8 venv
+python3 -m virtualenv -p python3.11 venv
 source venv/bin/activate
 pip install pip-tools
 pip-sync requirements.txt
