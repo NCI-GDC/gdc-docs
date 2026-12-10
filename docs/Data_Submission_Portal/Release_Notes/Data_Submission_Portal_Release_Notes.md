@@ -2,7 +2,7 @@
 
 | Version | Date |
 |---|---|
-| [v4.2.0](Data_Submission_Portal_Release_Notes.md#release-420) | October 29, 2026 |
+| [v4.2.0](Data_Submission_Portal_Release_Notes.md#release-420) | January 5, 2027 |
 | [v4.1.0](Data_Submission_Portal_Release_Notes.md#release-410) | June 29, 2026 |
 | [v4.0.0](Data_Submission_Portal_Release_Notes.md#release-400) | March 16, 2026 |
 | [v3.2.0](Data_Submission_Portal_Release_Notes.md#regular-maintenance-records-320) | June 30, 2025 |
@@ -32,7 +32,7 @@
 ## Release 4.2.0
 
 * __GDC Product__: GDC Data Submission Portal
-* __Release Date__: October 29, 2026
+* __Release Date__: January 5, 2027
 
 ### New Features and Changes
 

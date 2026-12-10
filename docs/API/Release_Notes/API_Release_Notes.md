@@ -3,7 +3,7 @@
 
 | Version | Date |
 |---|---|
-| [v8.6.0](API_Release_Notes.md#v860) | October 29, 2026 |
+| [v8.6.0](API_Release_Notes.md#v860) | January 5, 2027 |
 | [v8.5.0](API_Release_Notes.md#v850) | June 29, 2026 |
 | [v8.3.0](API_Release_Notes.md#v830) | March 16, 2026 |
 | [v7.9.1](API_Release_Notes.md#v791) | May 20, 2025 |
@@ -47,7 +47,7 @@
 ## v8.6.0
 
 * __GDC Product__: Application Programming Interface (API)
-* __Release Date__:  October 29, 2026
+* __Release Date__:  January 5, 2027
 
 ### New Features and Changes
 
