@@ -70,7 +70,7 @@
 * New Cases from Existing Projects
     * CPTAC-3 - 183 cases from melanoma cohort
 
-* New Data Sets 
+* New Data Sets
     * New WGS data available for the following pipelines:
         * GATK4 MuTect2 - raw and annotated VCFs + TBIs
         * VarScan2 - raw and annotated VCFs + TBIs
@@ -91,9 +91,11 @@ A complete list of files included in the GDC Data Portal can be found below:
 * [gdc_manifest_20260810_data_release_46.0_active.tsv](https://api.gdc.cancer.gov/data/e24cbfe8-36ed-4ce9-a8f8-02b13b832647)
 * [DR46 Project Level Manifests](https://api.gdc.cancer.gov/data/0f3e3f70-2d49-49f8-a805-c4642cac4929)
 * [DR46 New Files Manifest](https://api.gdc.cancer.gov/data/d8bab5e3-3844-4926-a461-adf034b608be)
- 
+
 ### Known Issues and Workarounds
 
+* For case AP-BNSQ from APOLLO-OV, the incorrect normal data was associated with the WGS variant calling. The normal alignment and WGS variant calls are no longer available for this case and will be restored in a future data release when the files are available.
+* For TCGA-PRAD, many of the post-operative PSA scores are erroneously labeled as pre-operative. This will be resolved in a future data release. For the pre-operative PSA scores, download this [supplementary file](https://portal.gdc.cancer.gov/files/51da847e-eafe-41cf-8788-8f8eeebc8ebb).
 * 146 cases from the CCDI-MCI project do not have diagnosis information associated with them. This data will be added in a future release.   
 * Some VCF headers from SvABA list the names of the BAM files they originated from instead of "NORMAL" and "TUMOR", in that order.
 * The slide image viewer does not display for any non-TCGA slides. At this time, these slides will need to be downloaded and viewed locally. Additionally, the slide image viewer does not display properly for 14 TCGA slides, which are identified [here](missing_tiling.txt).
